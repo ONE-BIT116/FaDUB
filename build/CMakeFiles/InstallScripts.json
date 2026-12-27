@@ -1,0 +1,27 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/FaDUK/build/cmake_install.cmake",
+		"D:/FaDUK/build/engine/core/cmake_install.cmake",
+		"D:/FaDUK/build/engine/platform/cmake_install.cmake",
+		"D:/FaDUK/build/engine/graphics/cmake_install.cmake",
+		"D:/FaDUK/build/engine/world/cmake_install.cmake",
+		"D:/FaDUK/build/engine/entities/cmake_install.cmake",
+		"D:/FaDUK/build/engine/simulation/cmake_install.cmake",
+		"D:/FaDUK/build/engine/transport/cmake_install.cmake",
+		"D:/FaDUK/build/engine/fluids/cmake_install.cmake",
+		"D:/FaDUK/build/engine/electricity/cmake_install.cmake",
+		"D:/FaDUK/build/engine/inventory/cmake_install.cmake",
+		"D:/FaDUK/build/engine/physics/cmake_install.cmake",
+		"D:/FaDUK/build/engine/assets/cmake_install.cmake",
+		"D:/FaDUK/build/engine/audio/cmake_install.cmake",
+		"D:/FaDUK/build/engine/jobs/cmake_install.cmake",
+		"D:/FaDUK/build/engine/serialization/cmake_install.cmake",
+		"D:/FaDUK/build/engine/profiling/cmake_install.cmake",
+		"D:/FaDUK/build/editor/cmake_install.cmake",
+		"D:/FaDUK/build/games/factory_demo/cmake_install.cmake",
+		"D:/FaDUK/build/tests/cmake_install.cmake",
+		"D:/FaDUK/build/benchmarks/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,2 @@
+C:\w64devkit\bin\ar.exe qc ..\..\lib\libfadub_graphics.a CMakeFiles/fadub_graphics.dir/src/renderer.cpp.obj CMakeFiles/fadub_graphics.dir/src/gpu_device.cpp.obj CMakeFiles/fadub_graphics.dir/src/sprite_batch.cpp.obj CMakeFiles/fadub_graphics.dir/src/texture_atlas.cpp.obj CMakeFiles/fadub_graphics.dir/src/camera.cpp.obj CMakeFiles/fadub_graphics.dir/src/isometric_map.cpp.obj
+C:\w64devkit\bin\ranlib.exe ..\..\lib\libfadub_graphics.a

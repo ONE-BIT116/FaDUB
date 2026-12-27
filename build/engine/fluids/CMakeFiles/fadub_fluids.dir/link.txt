@@ -1,0 +1,2 @@
+C:\w64devkit\bin\ar.exe qc ..\..\lib\libfadub_fluids.a CMakeFiles/fadub_fluids.dir/src/fluid_segment.cpp.obj
+C:\w64devkit\bin\ranlib.exe ..\..\lib\libfadub_fluids.a

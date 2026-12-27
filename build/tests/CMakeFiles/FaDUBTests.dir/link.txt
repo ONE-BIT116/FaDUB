@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\FaDUBTests.dir/objects.a
+C:\w64devkit\bin\ar.exe qc CMakeFiles\FaDUBTests.dir/objects.a @CMakeFiles\FaDUBTests.dir\objects1.rsp
+C:\w64devkit\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\FaDUBTests.dir/objects.a -Wl,--no-whole-archive -o ..\bin\FaDUBTests.exe -Wl,--out-implib,..\lib\libFaDUBTests.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\FaDUBTests.dir\linkLibs.rsp

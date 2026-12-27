@@ -1,0 +1,2 @@
+C:\w64devkit\bin\ar.exe qc ..\..\lib\libfadub_physics.a CMakeFiles/fadub_physics.dir/src/collision.cpp.obj
+C:\w64devkit\bin\ranlib.exe ..\..\lib\libfadub_physics.a

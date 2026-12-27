@@ -1,0 +1,2 @@
+C:\w64devkit\bin\ar.exe qc ..\..\lib\libfadub_simulation.a CMakeFiles/fadub_simulation.dir/src/timestep.cpp.obj CMakeFiles/fadub_simulation.dir/src/simulation.cpp.obj
+C:\w64devkit\bin\ranlib.exe ..\..\lib\libfadub_simulation.a

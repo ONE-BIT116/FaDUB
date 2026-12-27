@@ -1,0 +1,2 @@
+C:\w64devkit\bin\ar.exe qc ..\..\lib\libfadub_assets.a CMakeFiles/fadub_assets.dir/src/asset_manager.cpp.obj
+C:\w64devkit\bin\ranlib.exe ..\..\lib\libfadub_assets.a
