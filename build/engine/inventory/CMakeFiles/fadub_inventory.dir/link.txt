@@ -1,0 +1,2 @@
+C:\w64devkit\bin\ar.exe qc ..\..\lib\libfadub_inventory.a
+C:\w64devkit\bin\ranlib.exe ..\..\lib\libfadub_inventory.a

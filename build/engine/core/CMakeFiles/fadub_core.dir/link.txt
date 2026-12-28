@@ -1,0 +1,2 @@
+C:\w64devkit\bin\ar.exe qc ..\..\lib\libfadub_core.a CMakeFiles/fadub_core.dir/src/core_types.cpp.obj CMakeFiles/fadub_core.dir/src/math.cpp.obj CMakeFiles/fadub_core.dir/src/log.cpp.obj
+C:\w64devkit\bin\ranlib.exe ..\..\lib\libfadub_core.a

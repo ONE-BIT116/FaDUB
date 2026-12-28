@@ -1,0 +1,2 @@
+C:\w64devkit\bin\ar.exe qc ..\..\lib\libfadub_world.a CMakeFiles/fadub_world.dir/src/world.cpp.obj CMakeFiles/fadub_world.dir/src/chunk.cpp.obj CMakeFiles/fadub_world.dir/src/tile.cpp.obj
+C:\w64devkit\bin\ranlib.exe ..\..\lib\libfadub_world.a
